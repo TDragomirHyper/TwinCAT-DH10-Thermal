@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <POU Name="FB_NTCLE" Id="{370d0db7-70b0-4657-a1b6-bb751f3b5394}" SpecialFunc="None">
+    <Declaration><![CDATA[FUNCTION_BLOCK FB_NTCLE
+VAR_OUTPUT
+	temp_C			:REAL;
+	temp_C_2		:REAL;
+	temp_C_3		:REAL;
+	temp_C_4		:REAL;
+END_VAR
+VAR
+	temp_raw AT %I*		:INT;
+	temp_raw_2 AT %I*	:INT;
+	temp_raw_3 AT %I*	:INT;
+	temp_raw_4 AT %I*	:INT;
+END_VAR
+
+]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[temp_C := INT_TO_REAL(temp_raw)/100.0;
+temp_C_2 := INT_TO_REAL(temp_raw_2)/100.0;
+temp_C_3 := INT_TO_REAL(temp_raw_3)/100.0;
+temp_C_4 := INT_TO_REAL(temp_raw_4)/100.0;
+]]></ST>
+    </Implementation>
+  </POU>
+</TcPlcObject>

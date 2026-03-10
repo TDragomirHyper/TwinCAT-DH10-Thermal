@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <POU Name="MAIN" Id="{c222a095-fa29-4443-9cfe-b31ac0f5ce2f}" SpecialFunc="None">
+    <Declaration><![CDATA[PROGRAM MAIN
+VAR
+	fb_ntcle : FB_NTCLE;
+END_VAR]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[fb_ntcle();]]></ST>
+    </Implementation>
+  </POU>
+</TcPlcObject>
